@@ -576,5 +576,46 @@ a.artifact-card:hover .artifact-link::after{ transform:translateX(3px); }
 .page-intro h1{ font-size:clamp(30px,4.2vw,44px); max-width:20ch; margin-bottom:16px; letter-spacing:-0.02em; }
 .page-intro .sub{ font-size:16px; line-height:1.55; color:var(--steel); max-width:60ch; }
 
+.lecture-catalog .catalog-row p{
+  font-size:14px;
+  color:var(--steel);
+  margin:6px 0 0;
+  max-width:68ch;
+}
+.lecture-list{ display:flex; flex-direction:column; gap:0; }
+.lecture-item{
+  display:grid;
+  grid-template-columns:72px 1fr;
+  gap:24px;
+  padding:32px 0;
+  border-bottom:1px solid var(--hairline);
+}
+.lecture-item:first-child{ padding-top:0; }
+.lecture-num{
+  font-family:var(--font-mono);
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.04em;
+  color:var(--brand-tag);
+  padding-top:6px;
+}
+.lecture-body h3{
+  font-size:26px;
+  line-height:1.25;
+  margin-bottom:10px;
+  letter-spacing:-0.02em;
+}
+.lecture-body p{
+  font-size:16px;
+  line-height:1.55;
+  color:var(--slate);
+  max-width:68ch;
+  margin-bottom:14px;
+}
+.lecture-body .case-links{ margin:16px 0 0; }
+@media (max-width:700px){
+  .lecture-item{ grid-template-columns:1fr; gap:8px; }
+}
+
 .reveal{ opacity:0; transform:translateY(10px); transition:opacity .4s ease, transform .4s ease; }
 .reveal.in{ opacity:1; transform:none; }

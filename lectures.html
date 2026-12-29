@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Лекции - Основы UX и проектирования - Виталий Болатаев</title>
+<meta name="description" content="Курс МФТИ «Основы UX и проектирования»: программа, 12 лекций по HCI, UX-исследованиям, доступности, метрикам, LLM и геймификации.">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .page-intro h1{ font-size:48px; }
+  .section-head h2{ font-size:32px; }
+  .lecture-body h3{ font-size:24px; }
+  .lecture-body p, .lecture-catalog .catalog-row p, .page-intro .sub{ font-size:16px; }
+  @media (max-width:700px){
+    .page-intro h1{ font-size:36px; }
+    .section-head h2{ font-size:26px; }
+    .lecture-body h3{ font-size:22px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-mark"><b>Виталий Болатаев</b></a>
+    <button class="nav-toggle" aria-label="Меню" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="about.html">Обо мне</a></li>
+      <li><a href="lectures.html" class="active">Лекции</a></li>
+      <li><a href="projects.html">Проекты</a></li>
+      <li><a href="talks.html">Выступления</a></li>
+      <li><a href="tools.html">Инструменты</a></li>
+      <li><a href="publications.html">Публикации</a></li>
+      <li><a href="blog.html">Блог</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-intro">
+  <div class="wrap">
+    <div class="eyebrow">МФТИ · программная инженерия · 12 лекций</div>
+    <h1>Основы UX и проектирования</h1>
+    <p class="sub">
+      Курс по человеко-компьютерному взаимодействию для студентов программной инженерии:
+      от определения UX и психофизиологии восприятия до интервью, метрик, доступности,
+      разговорных интерфейсов и геймификации. Материалы разложены по программе курса.
+    </p>
+    <div class="hero-cta" style="margin:28px 0 0;">
+      <a class="btn btn-primary" href="assets/lectures/Programma_kursa_Osnovy_UX_i_proektirovaniya.pdf" target="_blank" rel="noopener">Программа курса · PDF</a>
+      <a class="btn btn-ghost" href="assets/lectures/Programma_kursa_Osnovy_UX_i_proektirovaniya.docx">Скачать программу · DOCX</a>
+    </div>
+  </div>
+</header>
+
+<section class="section tight">
+  <div class="wrap">
+    <div class="stat-strip">
+      <div class="stat-cell"><div class="n">12</div><div class="l">лекций в курсе</div></div>
+      <div class="stat-cell"><div class="n">556</div><div class="l">слайдов в материалах</div></div>
+      <div class="stat-cell"><div class="n">HCI</div><div class="l">и UX как инженерия</div></div>
+      <div class="stat-cell"><div class="n">PDF</div><div class="l">программа и конспекты</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">Силлабус</div>
+        <h2>Программа курса</h2>
+      </div>
+      <p class="sub">Темы идут в порядке программы: сначала основания HCI, затем исследование, оценка и прикладные методы.</p>
+    </div>
+
+    <div class="catalog lecture-catalog reveal">
+      <div class="catalog-row">
+        <div class="idx">01</div>
+        <div>
+          <div class="ttl">Введение. Человек и компьютер</div>
+          <p>UX и UI как инженерная дисциплина HCI: история, usability, типы ошибок и свойства интерфейса.</p>
+        </div>
+        <div class="meta">Тема 1</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">02</div>
+        <div>
+          <div class="ttl">Психофизиология восприятия</div>
+          <p>Каналы восприятия, законы UX и цвет: как внимание и ограничения восприятия влияют на интерфейс.</p>
+        </div>
+        <div class="meta">Тема 2</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">03</div>
+        <div>
+          <div class="ttl">Аффордансы и метафоры</div>
+          <p>Семиотика интерфейса, аффордансы Гибсона и Нормана, UX-райтинг и Tone of Voice.</p>
+        </div>
+        <div class="meta">Тема 3</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">04</div>
+        <div>
+          <div class="ttl">Паттерны взаимодействия и проектирования</div>
+          <p>Устойчивые модели поведения в интерфейсе, микровзаимодействия и дизайн-системы.</p>
+        </div>
+        <div class="meta">Тема 4</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">05</div>
+        <div>
+          <div class="ttl">CJM, User Story и JTBD</div>
+          <p>Персоны, сценарии, карта пути клиента и jobs to be done как артефакты продуктовой разработки.</p>
+        </div>
+        <div class="meta">Тема 5</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">06</div>
+        <div>
+          <div class="ttl">Оценка интерфейса и коммуникации</div>
+          <p>Discovery и Delivery, GOMS, эвристики Нильсена и Шнайдермана, разговор с дизайнером.</p>
+        </div>
+        <div class="meta">Тема 6</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">07</div>
+        <div>
+          <div class="ttl">Исследования и аналитика в UX</div>
+          <p>Качественные и количественные методы, юзабилити-тестирование и ментальные модели продуктов.</p>
+        </div>
+        <div class="meta">Тема 7</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">08</div>
+        <div>
+          <div class="ttl">Интервью с пользователями</div>
+          <p>Глубинные интервью, этнография, grounded theory и превращение инсайтов в требования.</p>
+        </div>
+        <div class="meta">Тема 8</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">09</div>
+        <div>
+          <div class="ttl">Доступность</div>
+          <p>Accessibility, WCAG, ГОСТ, языковая доступность и проверка прототипа на инклюзивность.</p>
+        </div>
+        <div class="meta">Тема 9</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">10</div>
+        <div>
+          <div class="ttl">Метрики опыта пользователя</div>
+          <p>CSI, NPS, SUS, продуктовые метрики и приоритизация фич, включая модель Кано.</p>
+        </div>
+        <div class="meta">Тема 10</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">11</div>
+        <div>
+          <div class="ttl">LLM, AI и UX</div>
+          <p>Разговорные интерфейсы, боты, Text-to-UI и роли в корпоративном UX на фоне больших языковых моделей.</p>
+        </div>
+        <div class="meta">Тема 11</div>
+      </div>
+      <div class="catalog-row">
+        <div class="idx">12</div>
+        <div>
+          <div class="ttl">Геймификация и игровые механики</div>
+          <p>Запасная тема: отличие геймификации от игры, мотивация и фреймворк Octalysis.</p>
+        </div>
+        <div class="meta">Тема 12</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-rule">
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">Материалы</div>
+        <h2>Лекции курса</h2>
+      </div>
+      <p class="sub">Каждая лекция открывается PDF. Номера совпадают с программой, даже если внутри старых слайдов сохранилась прежняя нумерация.</p>
+    </div>
+
+    <div class="lecture-list">
+      <article class="lecture-item" id="lecture-01">
+        <div class="lecture-num">01</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">36 слайдов · PDF</div>
+          <h3>Введение. Человек и компьютер. UX и UI как дисциплина HCI</h3>
+          <p>Что такое человеко-компьютерное взаимодействие и зачем оно разработчику. Лекция разбирает UX и UI как прикладную инженерию HCI, историю дисциплины, свойства интерфейса и то, почему удобство стало измеримой задачей бизнеса.</p>
+          <div class="tag-row"><span class="tag">HCI</span><span class="tag">UX / UI</span><span class="tag">Usability</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_01_Vvedenie_HCI_UX.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-02">
+        <div class="lecture-num">02</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">56 слайдов · PDF</div>
+          <h3>Психофизиология восприятия</h3>
+          <p>Как пользователь видит, слышит и действует в цифровом продукте. Каналы восприятия, пороги ощущений, законы UX от Фиттса и Хика до фон Ресторффа, цвет и ограничения внимания.</p>
+          <div class="tag-row"><span class="tag">Восприятие</span><span class="tag">Законы UX</span><span class="tag">Внимание</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_02_Psihofiziologiya_vospriyatiya.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-03">
+        <div class="lecture-num">03</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">48 слайдов · PDF</div>
+          <h3>Семиотика интерфейса. Аффордансы и метафоры</h3>
+          <p>Интерфейс как система знаков. Лекция связывает семиотику, аффордансы Гибсона и Нормана, метафоры и тон общения продукта с пользователем, включая UX-райтинг и Tone of Voice.</p>
+          <div class="tag-row"><span class="tag">Семиотика</span><span class="tag">Аффордансы</span><span class="tag">UX-райтинг</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_03_Semiotika_affordansy_metafory.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-04">
+        <div class="lecture-num">04</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">36 слайдов · PDF</div>
+          <h3>Паттерны взаимодействия и паттерны проектирования</h3>
+          <p>Устойчивые модели поведения в интерфейсе: прокрутка, меню, формы, жесты, отмена действий. От паттернов взаимодействия лекция переходит к дизайн-системам, токенам и повторному использованию решений.</p>
+          <div class="tag-row"><span class="tag">Паттерны</span><span class="tag">Дизайн-системы</span><span class="tag">Микровзаимодействия</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_04_Patterny_vzaimodeystviya.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-05">
+        <div class="lecture-num">05</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">35 слайдов · PDF</div>
+          <h3>Customer Journey Map, персоны, User Story и JTBD</h3>
+          <p>Как упаковать знание о пользователе в рабочие артефакты. Персоны, сценарии, CJM, user story и jobs to be done помогают команде видеть путь клиента, ожидания и точки, где продукт ломается.</p>
+          <div class="tag-row"><span class="tag">CJM</span><span class="tag">JTBD</span><span class="tag">Персоны</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_05_CJM_User_Story_JTBD.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-06">
+        <div class="lecture-num">06</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">48 слайдов · PDF</div>
+          <h3>Оценка интерфейса и коммуникации</h3>
+          <p>О чем говорить с дизайнером и как оценивать макет до разработки. Discovery и Delivery, таксономия методов, GOMS и KLM, эвристики Нильсена, Шнайдермана и защита от ошибок.</p>
+          <div class="tag-row"><span class="tag">Эвристики</span><span class="tag">GOMS</span><span class="tag">Discovery</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_06_Ocenka_interfeysa.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-07">
+        <div class="lecture-num">07</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">52 слайда · PDF</div>
+          <h3>Исследования и аналитика в UX. Ментальные модели продуктов</h3>
+          <p>Когда спрашивать экспертов, а когда идти к пользователям. Этнография, опросы, модерируемые и немодерируемые тесты, выборка, типы данных и ментальные модели, включая антропоморфизм интерфейсов.</p>
+          <div class="tag-row"><span class="tag">UX-исследования</span><span class="tag">Юзабилити-тесты</span><span class="tag">Ментальные модели</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_07_Issledovaniya_i_analitika.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-08">
+        <div class="lecture-num">08</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">55 слайдов · PDF</div>
+          <h3>Интервью с пользователями</h3>
+          <p>Глубинное интервью как способ понять опыт, мотивацию и контекст. Принципы беседы, этнографический взгляд, grounded theory и практический маршрут: рекрутинг, гайд, инсайты и работа с живыми данными.</p>
+          <div class="tag-row"><span class="tag">Интервью</span><span class="tag">Этнография</span><span class="tag">Качественные данные</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_08_Intervyu_s_polzovatelyami.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-09">
+        <div class="lecture-num">09</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">32 слайда · PDF</div>
+          <h3>Доступность. Проверка прототипа и продукта</h3>
+          <p>Accessibility как равная возможность пользоваться сервисом. Функциональная и языковая доступность, удобочитаемость, WCAG и ГОСТ, скринридеры, клавиатура и проверка макета до релиза.</p>
+          <div class="tag-row"><span class="tag">Accessibility</span><span class="tag">WCAG</span><span class="tag">Инклюзия</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_09_Dostupnost.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-10">
+        <div class="lecture-num">10</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">44 слайда · PDF</div>
+          <h3>Метрики опыта пользователя в цикле разработки</h3>
+          <p>Какие числа нужны команде и где метрики врут. CSI, NPS, SUS, UMUX-Lite, продуктовые показатели от выручки до удержания и приоритизация фич через RICE, MoSCoW, ICE и модель Кано.</p>
+          <div class="tag-row"><span class="tag">CSI / NPS</span><span class="tag">SUS</span><span class="tag">Кано</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_10_Metriki_UX.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-11">
+        <div class="lecture-num">11</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">57 слайдов · PDF</div>
+          <h3>LLM, AI и UX. Разговорные интерфейсы</h3>
+          <p>Боты, большие языковые модели и conversational UX. Лекция разбирает тест Тьюринга, отличие языкового поведения от других интерфейсов и то, как AI меняет проектирование цифровых продуктов.</p>
+          <div class="tag-row"><span class="tag">LLM</span><span class="tag">Conversational UX</span><span class="tag">AI</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_11_LLM_AI_UX.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lecture-item" id="lecture-12">
+        <div class="lecture-num">12</div>
+        <div class="lecture-body">
+          <div class="artifact-meta">57 слайдов · PDF · запасная тема</div>
+          <h3>Геймификация и игровые механики</h3>
+          <p>Зачем продукту игровые механики и чем геймификация отличается от игры. Фреймворк Octalysis, мотивационные драйверы, примеры в цифровых сервисах и темная сторона: непредсказуемость и избегание потерь.</p>
+          <div class="tag-row"><span class="tag">Геймификация</span><span class="tag">Octalysis</span><span class="tag">Мотивация</span></div>
+          <div class="case-links">
+            <a class="btn btn-primary" href="assets/lectures/Lekciya_12_Gejmifikaciya.pdf" target="_blank" rel="noopener">Открыть лекцию · PDF</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-mark">© Виталий Болатаев · архив обновляется</div>
+    <div class="footer-links">
+      <a href="mailto:v.v.bolatev@gmail.com">Email</a>
+      <a href="https://t.me/lilalogos" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.linkedin.com/in/%D0%B2%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9-%D0%B1%D0%BE%D0%BB%D0%B0%D1%82%D0%B0%D0%B5%D0%B2-33798210a/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.facebook.com/vitaliy.bolataev/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
